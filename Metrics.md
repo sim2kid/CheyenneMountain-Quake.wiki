@@ -68,4 +68,4 @@
 # Media
 If you would like more explanation, please watch the video below
 
-[![YouTube Thumbnail](https://raw.githubusercontent.com/sim2kid/CheyenneMountain-QuakeMap/main/images/YTThumbNail.png)](https://www.youtube.com/watch?v=VYu3PvRPZR8)
+[![YouTube Thumbnail](https://raw.githubusercontent.com/sim2kid/CheyenneMountain-QuakeMap/main/images/YTThumbNail.png)](https://youtu.be/l1MrtrY1BsA)
