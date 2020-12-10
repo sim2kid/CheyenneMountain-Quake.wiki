@@ -9,7 +9,7 @@
 
 ### Paths
 
-**Narrow**: 8 x7 Units
+**Narrow**: 64 x1 Units
 
 **Normal**: 64 x3 Units
 
